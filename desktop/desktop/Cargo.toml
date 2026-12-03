@@ -1,0 +1,4 @@
+[workspace]
+members = ["crates/notices-core", "crates/dahgan-license"]
+exclude = ["src-tauri"]
+resolver = "2"

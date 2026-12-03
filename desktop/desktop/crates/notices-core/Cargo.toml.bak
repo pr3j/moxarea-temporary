@@ -1,0 +1,19 @@
+[package]
+name = "notices-core"
+version = "0.1.0"
+edition = "2021"
+
+[package.metadata.vcpkg]
+git = "https://github.com/microsoft/vcpkg"
+branch = "master"
+
+[dependencies]
+rusqlite = { version = "0.31", features = ["bundled-sqlcipher"] }
+serde_json = "1"
+sha2 = "0.10"
+uuid = { version = "=1.8.0", features = ["v4"] }
+zip = { version = "0.6", default-features = false, features = ["deflate"] }
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+getrandom = "0.2"
+tiny_http = "0.12"

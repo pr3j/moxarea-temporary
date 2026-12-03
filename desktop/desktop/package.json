@@ -1,0 +1,34 @@
+{
+  "name": "moxarea-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri",
+    "test:search": "esbuild src/search.test.ts --bundle --platform=node --format=cjs --outfile=.test-search.cjs --log-level=warning && node .test-search.cjs && node -e \"require('fs').rmSync('.test-search.cjs',{force:true})\"",
+    "test:i18n": "node scripts/test-i18n.cjs",
+    "test": "npm run test:search && npm run test:i18n && npm run test:themes",
+    "test:themes": "esbuild src/themes.test.ts --bundle --platform=node --format=cjs --outfile=.test-themes.cjs --log-level=warning && node .test-themes.cjs && node -e \"require('fs').rmSync('.test-themes.cjs',{force:true})\""
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/plugin-dialog": "^2.0.0",
+    "jalaali-js": "^1.2.7",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "@types/jalaali-js": "^1.2.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}

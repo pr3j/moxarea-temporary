@@ -1,0 +1,46 @@
+name: moxarea
+description: Offline-first tracker for court-appointed expert cases and notices.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  sqflite_sqlcipher: ^3.1.0+1
+  flutter_secure_storage: ^11.2.0
+  local_auth: ^3.0.2
+  path: ^1.9.0
+  path_provider: ^2.1.3
+  uuid: ^4.4.0
+  shamsi_date: ^1.0.0
+  file_picker: ^13.1.0
+  image_picker: ^1.1.0
+  crypto: ^3.0.3
+  cryptography: ^2.7.0
+  mobile_scanner: ^7.0.0
+  archive: ^4.5.2
+  share_plus: ^13.3.1
+  open_filex: ^4.4.0
+  pdf: ^3.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/status/
+    - assets/logo.png
+    - assets/fonts/Dana2_Variable.ttf
+  fonts:
+    - family: Dana
+      fonts:
+        - asset: assets/fonts/Dana2_Variable.ttf
